@@ -30,4 +30,4 @@ cp -f package/diy/changen/passwallMakefile package/passwall/luci-app-passwall/Ma
 cp -f package/diy/changen/X86Makefile target/linux/x86/Makefile
 
 rm -rf feeds/packages/lang/golang
-git clone https://github.com/sbwml/packages_lang_golang -b 26.x feeds/packages/lang/golang
+git clone https://github.com/sbwml/packages_lang_golang -b 27.x feeds/packages/lang/golang
