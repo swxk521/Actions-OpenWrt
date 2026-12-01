@@ -26,7 +26,7 @@ sed -i 's/default 160/default 2000/g' config/Config-images.in
 
 sed -n 's/^PKG_VERSION:=//p' package/passwall2/luci-app-passwall2/Makefile | xargs -I {} sed -i "s/DIYVERSION/{}/g" package/diy/changen/passwall2Makefile
 sed -n 's/^PKG_RELEASE:=//p' package/passwall2/luci-app-passwall2/Makefile | xargs -I {} sed -i "s/DIYRELEASE/{}/g" package/diy/changen/passwall2Makefile
-cp -f package/diy/changen/passwall2Makefile package/passwall/luci-app-passwall2/Makefile
+cp -f package/diy/changen/passwall2Makefile package/passwall2/luci-app-passwall2/Makefile
 cp -f package/diy/changen/X86Makefile target/linux/x86/Makefile
 
 rm -rf feeds/packages/lang/golang
