@@ -23,6 +23,8 @@
 sed -i 's/192.168.1.1/192.168.5.1/g' package/base-files/files/bin/config_generate
 sed -i 's/ImmortalWrt/OpenWrt/g' package/base-files/files/bin/config_generate
 sed -i 's/default 160/default 2000/g' config/Config-images.in
+cp -f package/diy/changen/grub-pc.cfg target/linux/x86/image/grub-pc.cfg
+cp -f package/diy/changen/grub-efi.cfg target/linux/x86/image/grub-efi.cfg
 
 sed -n 's/^PKG_VERSION:=//p' package/passwall2/luci-app-passwall2/Makefile | xargs -I {} sed -i "s/DIYVERSION/{}/g" package/diy/changen/passwall2Makefile
 sed -n 's/^PKG_RELEASE:=//p' package/passwall2/luci-app-passwall2/Makefile | xargs -I {} sed -i "s/DIYRELEASE/{}/g" package/diy/changen/passwall2Makefile
