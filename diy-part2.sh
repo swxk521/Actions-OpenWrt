@@ -23,6 +23,7 @@
 sed -i 's/192.168.1.1/192.168.5.1/g' package/base-files/files/bin/config_generate
 sed -i 's/ImmortalWrt/OpenWrt/g' package/base-files/files/bin/config_generate
 sed -i 's/default 160/default 2000/g' config/Config-images.in
+sed -i '/if ! uci_quiet get firewall\.\${zone}; then/,/^[[:space:]]*fi$/s/^/#/' feeds/packages/utils/dockerd/files/dockerd.init
 cp -f package/diy/changen/grub-pc.cfg target/linux/x86/image/grub-pc.cfg
 cp -f package/diy/changen/grub-efi.cfg target/linux/x86/image/grub-efi.cfg
 
